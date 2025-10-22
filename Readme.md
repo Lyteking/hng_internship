@@ -1,0 +1,1 @@
+This is a project that prints a user profile, with the current time stamp and cat facts
